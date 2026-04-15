@@ -1,0 +1,3 @@
+please hit this url into browser so the project will open
+
+http://localhost/business-rating/
