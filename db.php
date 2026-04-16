@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $pass = "";
-$dbname = "database"; // As per your phpMyAdmin screenshot
+$dbname = "database"; 
 
 $conn = new mysqli($host, $user, $pass, $dbname);
 
