@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* ================= GLOBAL STYLES ================= */
+
 body {
     background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
     font-family: 'Inter', sans-serif;
@@ -29,7 +29,7 @@ h3 {
     letter-spacing: -0.5px;
 }
 
-/* ================= TABLE DESIGN ================= */
+
 .table {
     border-collapse: separate;
     border-spacing: 0 8px;
@@ -64,7 +64,7 @@ table td {
     font-size: 14px;
 }
 
-/* ================= RATING STARS ================= */
+
 .read-only-raty {
     white-space: nowrap;
     cursor: pointer;
@@ -80,7 +80,7 @@ table td {
     transform: scale(1.1);
 }
 
-/* ================= BUTTONS ================= */
+
 .btn {
     border-radius: 8px;
     font-weight: 500;
@@ -88,7 +88,7 @@ table td {
     transition: all 0.3s;
 }
 
-/* ADD BUSINESS BUTTON */
+
 .btn-primary {
     background: linear-gradient(45deg, #3b82f6, #2563eb);
     border: none;
@@ -100,7 +100,7 @@ table td {
     box-shadow: 0 6px 15px rgba(37, 99, 235, 0.3);
 }
 
-/* EDIT BUTTON */
+
 .btn-warning {
     background: #fef3c7;
     color: #d97706;
@@ -113,7 +113,6 @@ table td {
     border-color: #fbbf24;
 }
 
-/* DELETE BUTTON */
 .btn-danger {
     background: #fee2e2;
     color: #dc2626;
@@ -126,13 +125,13 @@ table td {
     border-color: #fca5a5;
 }
 
-/* SAVE/SUBMIT BUTTONS IN MODAL */
+
 .btn-success {
     background: #10b981;
     border: none;
 }
 
-/* ================= MODAL STYLING ================= */
+
 .modal-content {
     border: none;
     border-radius: 16px;
@@ -163,35 +162,33 @@ table td {
     border-color: #3b82f6;
 }
 
-/* Ensure action buttons don't stack weirdly */
+
 td .btn {
     margin: 2px;
     min-width: 80px;
 }
 
-/* 1. Make Table Headers Bold and Darker */
+
 table thead th {
-    font-weight: 700 !important; /* Extremely bold for headers */
+    font-weight: 700 !important; 
     color: #1e293b !important;
     text-transform: uppercase;
     font-size: 13px;
 }
 
-/* 2. Bold the ID Column */
+
 table tbody td:first-child {
     font-weight: 700;
-    color: #3b82f6; /* Subtle blue to make ID stand out */
+    color: #3b82f6;
 }
 
 
 
-/* 4. Bold the rest of the text data slightly */
 table tbody td {
-    font-weight: 500; /* Medium bold for Address, Phone, Email */
+    font-weight: 500; 
 }
 
-/* ================= BOLDING DATA FIELDS ================= */
-/* Bold Table Headers */
+
 table thead th {
     font-weight: 700 !important;
     color: #0f172a !important; 
@@ -199,20 +196,19 @@ table thead th {
     font-size: 13px;
 }
 
-/* Bold the ID (Column 1) */
 table tbody td:nth-child(1) {
     font-weight: 700;
     color: #3b82f6; 
 }
 
-/* Bold the Name (Column 2) */
+
 table tbody td:nth-child(2) {
     font-weight: 700;
     color: #1e293b;
     font-size: 15px;
 }
 
-/* Bold Address, Phone, Email (Columns 3, 4, 5) */
+
 table tbody td:nth-child(3),
 table tbody td:nth-child(4),
 table tbody td:nth-child(5) {
@@ -220,17 +216,15 @@ table tbody td:nth-child(5) {
     color: #334155;
 }
 
-/* Bold the Avg Rating Column Header (Column 6) */
 table thead th:nth-child(6) {
     font-weight: 800;
 }
 
-/* ================= MODAL & POPUP EXTRAS ================= */
 .rounded-16 {
     border-radius: 16px !important;
 }
 
-/* Style for the SweetAlert title */
+
 .swal2-title {
     font-family: 'Inter', sans-serif !important;
     font-weight: 600 !important;
