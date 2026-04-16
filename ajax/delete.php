@@ -2,8 +2,7 @@
 include '../db.php';
  
 $id = $_POST['id'];
- 
-// Also delete all ratings for this business (keep data clean)
+
 $del_ratings = $conn->prepare("DELETE FROM ratings WHERE business_id = ?");
 $del_ratings->bind_param("i", $id);
 $del_ratings->execute();
