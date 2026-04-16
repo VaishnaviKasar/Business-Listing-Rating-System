@@ -1,7 +1,7 @@
 $(document).ready(function() {
     loadBusinesses();
 
-    // 1. Initialize Raty for the Input in the Rating Modal
+   
     $('#raty-input').raty({
         path: 'assets/images',
         half: true,
@@ -13,7 +13,7 @@ $(document).ready(function() {
         }
     });
 
-    // 2. Unified Submission Handler with Validation
+ 
     $('#businessForm, #ratingForm').submit(function(e) {
         e.preventDefault();
         const form = $(this);
@@ -43,7 +43,7 @@ $(document).ready(function() {
     });
 });
 
-// 3. Validation Logic
+
 function validateForm(formData) {
     const emailObj = formData.find(item => item.name === 'email');
     const phoneObj = formData.find(item => item.name === 'phone');
@@ -57,8 +57,7 @@ function validateForm(formData) {
         return false;
     }
 
-    // Phone validation (10 digits, starts with 6,7,8,9)
-    // This regex strictly checks: Starts with 6-9, then exactly 9 more digits
+
     const phoneRegex = /^[6-9]\d{9}$/;
     if (!phoneRegex.test(phone)) {
         Swal.fire({
@@ -124,14 +123,14 @@ function editBiz(id) {
 
 
 function validateForm(formData) {
-    // Find the values from the serialized array
+ 
     const emailObj = formData.find(item => item.name === 'email');
     const phoneObj = formData.find(item => item.name === 'phone');
     
     const email = emailObj ? emailObj.value : "";
     const phone = phoneObj ? phoneObj.value : "";
 
-    // 1. Unified Email Validation Style
+ 
     if (!email.includes('@')) {
         Swal.fire({
             title: 'Invalid Email',
@@ -143,7 +142,7 @@ function validateForm(formData) {
         return false;
     }
 
-    // 2. Unified Phone Validation Style
+
     const phoneRegex = /^[6-9]\d{9}$/;
     if (!phoneRegex.test(phone)) {
         Swal.fire({
